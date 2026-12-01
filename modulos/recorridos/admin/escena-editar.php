@@ -34,6 +34,6 @@ rec_cabecera($escena ? 'Editar escena' : 'Nueva escena');
       <option value="<?= $i ?>" <?= $i === $orden ? 'selected' : '' ?>><?= $i ?></option>
     <?php endfor; ?>
   </select>
-  <button class="boton boton--primario">Guardar escena</button>
+  <?php rec_acciones_formulario('Guardar escena', $url); ?>
 </form>
 <?php rec_pie(); ?>

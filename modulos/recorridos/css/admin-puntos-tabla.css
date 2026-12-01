@@ -10,25 +10,7 @@
 .rec-puntos-contexto { margin: 0; color: #526176; }
 .rec-puntos-formulario { margin-block: 1.25rem 1.5rem; }
 .rec-puntos-formulario[hidden] { display: none; }
-.rec-puntos-formulario__encabezado {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  max-width: 42rem;
-  margin-bottom: .75rem;
-}
-.rec-puntos-formulario__encabezado h2 { margin: 0; }
-.rec-puntos-cerrar {
-  padding: .4rem .7rem;
-  border: 1px solid #cbd5e1;
-  border-radius: .45rem;
-  background: #fff;
-  color: #334155;
-  font: inherit;
-  cursor: pointer;
-}
-.rec-puntos-cerrar:hover { background: #f1f5f9; }
+.rec-puntos-formulario > h2 { margin: 0; }
 .rec-puntos-titulo-lista { margin-block: 1.5rem .75rem; }
 .rec-puntos-tabla-contenedor {
   width: 100%;
