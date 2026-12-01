@@ -221,6 +221,8 @@
   box-sizing: border-box;
 }
 .rec-visor-escena__archivo[hidden] { display: none; }
+.rec-visor-escena__archivo > .rec-imagen,
+.rec-visor__marco:has(> img) { background: var(--blanco); }
 .rec-visor-escena__archivo > a,
 .rec-visor-escena__archivo > video {
   display: flex;
@@ -283,6 +285,7 @@
   border: 1px solid white;
   border-radius: 50%;
   background: rgb(255 255 255 / 45%);
+  box-shadow: 0 0 0 1px rgb(13 22 37 / 65%);
   cursor: pointer;
 }
 .rec-visor-escena__punto.activo { background: white; }
