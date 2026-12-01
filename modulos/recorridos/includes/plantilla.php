@@ -29,6 +29,18 @@ function rec_campos_texto(string $titulo, string $descripcion): void
     <?php
 }
 
+function rec_acciones_formulario(string $guardar, string $volver): void
+{
+    ?>
+    <div class="fila">
+      <button class="boton boton--primario" type="submit" name="accion" value="guardar"><?= e($guardar) ?></button>
+      <a class="boton boton--secundario" href="<?= e($volver) ?>"
+         data-rec-cancelar <?= rec_es_post() ? 'data-rec-pendiente' : '' ?>>Cancelar</a>
+    </div>
+    <script defer src="<?= e(RUTA_BASE . '/modulos/recorridos/js/admin-cancelar.js') ?>"></script>
+    <?php
+}
+
 function rec_filtro_categorias(array $opciones, int|string|null $categoria): void
 {
     ?>

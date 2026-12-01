@@ -50,21 +50,11 @@ $formularioVisible = $punto !== null || rec_es_post();
 </div>
 
 <section class="rec-puntos-formulario" id="rec-punto-formulario" <?= $formularioVisible ? '' : 'hidden' ?>>
-  <div class="rec-puntos-formulario__encabezado">
-    <h2><?= $punto ? 'Editar punto' : 'Nuevo punto' ?></h2>
-    <?php if (!$punto): ?>
-      <button class="rec-puntos-cerrar" type="button" id="rec-punto-cerrar">Cerrar</button>
-    <?php endif; ?>
-  </div>
+  <h2><?= $punto ? 'Editar punto' : 'Nuevo punto' ?></h2>
   <form class="panel rec-formulario" method="post">
     <?= campo_token() ?>
     <?php rec_campos_texto($titulo, $descripcion); ?>
-    <button class="boton boton--primario" name="accion" value="guardar">
-      <?= $punto ? 'Guardar cambios' : 'Guardar punto' ?>
-    </button>
-    <?php if ($punto): ?>
-      <a class="boton boton--secundario" href="<?= e($url) ?>">Cancelar</a>
-    <?php endif; ?>
+    <?php rec_acciones_formulario($punto ? 'Guardar cambios' : 'Guardar punto', $url); ?>
   </form>
 </section>
 

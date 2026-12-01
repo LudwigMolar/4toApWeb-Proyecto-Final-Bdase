@@ -37,6 +37,6 @@ rec_cabecera($recorrido ? 'Editar recorrido' : 'Nuevo recorrido');
       rec_selector('carrera_id', 'Carrera o área', $opciones, $general ? 'general' : $carreraId, true);
   } ?>
   <?php rec_campos_texto($titulo, $descripcion); ?>
-  <button class="boton boton--primario">Guardar recorrido</button>
+  <?php rec_acciones_formulario('Guardar recorrido', 'index.php'); ?>
 </form>
 <?php rec_pie(); ?>
